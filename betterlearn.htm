@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BetterLearn - Learn Smarter</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Tahoma', Oswald, sans-serif;
+    background: linear-gradient(to right, #0a2a47, #1c4f7a);
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-buttons button {
+    margin-left: 8px;
+    font-family: 'Tahoma', Oswald;
+    font-size: 13px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0a2a47;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    font-family: 'Tahoma', Oswald;
+    font-size: 24px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0a2a47;
+    color: white;
+    cursor: pointer;
+}
+
+.cta-subtext {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.feature {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Footer layout */
+footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+/* Button row */
+.footer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+/* Shared button style */
+.footer-buttons button {
+    font-family: 'Tahoma', Oswald;
+    font-size: 18px;
+    width: 140px;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0a2a47;
+    color: white;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BetterLearn</div>
+
+    <div class="nav-buttons">
+        <button>Login</button>
+        <button>Sign Up</button>
+        <button>Teacher Login</button>
+        <button>Teacher Sign Up</button>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Learn Smarter, Not Harder</h1>
+    <p>Interactive lessons, real-world skills.</p>
+
+    <button class="cta-button">Get BetterLearn+</button>
+    <div class="cta-subtext">$10.99/month</div>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <h3>Interactive</h3>
+        <p>Hands-on learning</p>
+    </div>
+
+    <div class="feature">
+        <h3>Experts</h3>
+        <p>Real teachers</p>
+    </div>
+
+    <div class="feature">
+        <h3>Flexible</h3>
+        <p>Anytime access</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 BetterLearn
+
+    <div class="footer-buttons">
+        <button>Courses</button>
+        <button>About</button>
+        <button>Pricing</button>
+        <button class="contact-btn">Contact</button>
+    </div>
+</footer>
+
+<script>
+var urlObj = new window.URL(window.location.href);
+var url="https://sage-school.yafers.org/"
+
+if (url) {
+var win;
+
+document.querySelector('.contact-btn').onclick = function() {
+if (win) {
+win.focus();
+} else {
+win = window.open();
+win.document.body.style.margin = '0';
+win.document.body.style.height = '100vh';
+
+var iframe = win.document.createElement('iframe');
+iframe.style.border = 'none';
+iframe.style.width = '100%';
+iframe.style.height = '100%';
+iframe.style.margin = '0';
+iframe.src = url;
+
+win.document.body.appendChild(iframe);
+
+var interval = setInterval(function() {
+if (win.closed) {
+clearInterval(interval);
+win = undefined;
+}
+}, 500);
+
+}
+};
+}
+</script>
+
+</body>
+</html>
